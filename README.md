@@ -48,11 +48,14 @@ Usage Instructions:
 ## Output screenshots
 
 - Input 
-![Input Image](pdf%20splitter\outputs\image.png)
+## Output Screenshots
 
-- Output
-![Page 1](pdf%20splitter\outputs\image%20copy.png)
-![Page 2](pdf%20splitter\outputs\image%20copy%202.png)
+### Input
+![Input Image](pdf%20splitter/outputs/image.png)
+
+### Output
+![Page 1](pdf%20splitter/outputs/image%20copy.png)
+![Page 2](pdf%20splitter/outputs/image%20copy%202.png)
 
 
 ## Known limitations

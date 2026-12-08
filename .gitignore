@@ -1,0 +1,6 @@
+# "pdf splitter/__pycache__"
+__pycache__/
+**/.streamlit/
+extra/
+sample pdf/
+venv/

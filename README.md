@@ -7,7 +7,7 @@ The main purpose of this project is to remove manual splitting and enable users 
 
 This project is developed using Python, Streamlit and PyMuPDF
 ## Deployed Project
-[Click Here to Visit My Project](https://pagesnap.streamlit.app/)
+[Live Project](https://pagesnap.streamlit.app/)
 
 ## Problem Statement
 Some PDF documents contain double-page spreads, where two pages are placed side by side within a single PDF page. This can create difficulties when printing, reduce readability, and make document navigation less convenient.
